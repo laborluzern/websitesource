@@ -1,10 +1,10 @@
 +++
-date = "2026-07-05T13:30:00+02:00"
+date = "2026-11-01T13:30:00+02:00"
 title = "Digitaler Unabhängigkeitstag / Digital Independence Day"
 image = "/img/event/did.jpg"
 +++
 
-__Nächster DuT:__ 5. Juli 2026 13:30 - 17:00
+__Nächster DuT:__ 1. November 2026 13:30 - 17:00 __Ausnahmsweise in der Loge Luzern, Moosstrasse 26, 6003 Luzern__
 
 
 Jeden ersten Sonntag im Monat auf die richtige Seite wechseln.
