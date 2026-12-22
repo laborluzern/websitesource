@@ -1,10 +1,10 @@
 +++
-date = "2026-12-06T13:30:00+02:00"
+date = "2027-01-10T13:30:00+02:00"
 title = "Digitaler Unabhängigkeitstag / Digital Independence Day"
 image = "/img/event/did.jpg"
 +++
 
-__Nächster DuT:__ 06. Dezember 2026 13:30 - 16:30
+__Nächster DuT:__ 10. Januar 2027 13:30 - 16:30
 
 
 Jeden ersten Sonntag im Monat auf die richtige Seite wechseln.
